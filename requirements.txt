@@ -1,0 +1,3 @@
+# bmvc-parking-py (Desktop GUI)
+# Zero dependências externas: usa exclusivamente Python + Tkinter + SQLite3.
+# Compatível com Python 3.10+ no Windows 11.

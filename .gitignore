@@ -1,0 +1,23 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados local e arquivos temporários do SQLite
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Arquivos de sistema do Windows e IDE
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Atalhos locais com caminhos absolutos da sua máquina (opcional)
+# start_parking.vbs
+# debug_parking.bat
